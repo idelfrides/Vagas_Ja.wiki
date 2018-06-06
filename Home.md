@@ -1,4 +1,4 @@
-Welcome to the Vagas_Ja wiki!
+# Welcome to the Vagas_Ja wiki!
 
 
 O projeto consiste em uma   **Aplicação Web**   que ilustre algumas informações sobre cada membro da equipe. Na qual, outras pessoas (uruários) podem enviar mensagem para um único membro ou para todos, por meio de um formulário de contato.
@@ -17,7 +17,7 @@ Bootstrap v4.0.0-beta.2 --> [Visit the site](https://getbootstrap.com)
 Framework: CodeIgniter 3.1.8  --> 
 [Know more](https://github.com/idelfrides/Codeigniter-Bootstrap)
 
-***
+
 
 STARTED PROJECT: 25th May, 2018.
 
