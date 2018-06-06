@@ -1,13 +1,13 @@
 # Welcome to the Vagas_Ja wiki!
 
 
-O projeto consiste em uma   **Aplicação Web**   que ilustre algumas informações sobre cada membro da equipe. Na qual, outras pessoas (uruários) podem enviar mensagem para um único membro ou para todos, por meio de um formulário de contato.
+O projeto consiste em uma   **Aplicação Web**   coleta de vagas de emprego e encaminhamento de candidatos. 
 
 ------------
 
 ### Project:
 
-This is THIRD ACTIVITY on Web Tecnologies subject - UFC-Sobrl 2018.1.
+This isTHE FINAL ONE on Web Tecnologies subject - UFC-Sobrl 2018.1.
 In this project we build a web application using a PHP framework, bootstrap 4.0 and others tecnologies.
 
 Tecnologies used: HTML5, CSS3, BOOTSTRAP 4.0, PHP 7.0.10,  JAVASCRIPT, jQUERY 3.3.1, POPPER and MYSQL
@@ -19,9 +19,9 @@ Framework: CodeIgniter 3.1.8  -->
 
 
 
-STARTED PROJECT: 25th May, 2018.
+STARTED PROJECT: 17th May, 2018.
 
-FINISHED DATE: 30th march, 2018.
+FIRST PART FINISHED DATE: 13th march, 2018.
 
 ------------
 
