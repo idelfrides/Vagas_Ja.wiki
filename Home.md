@@ -16,7 +16,8 @@ Bootstrap v4.0.0-beta.2 --> [Visit the site](https://getbootstrap.com)
 Framework: CodeIgniter 3.1.8  --> 
 [Know more](https://github.com/idelfrides/Codeigniter-Bootstrap)
 
--------------
+
+## Building project
 
 STARTED PROJECT: 17th May, 2018.
 
