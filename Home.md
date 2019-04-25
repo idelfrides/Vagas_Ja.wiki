@@ -27,6 +27,6 @@ FULL PROJECT FINISHED DATE: 23th JUN, 2018.
 
 ------------
 
-@Contributers: JAIRO CHAVES | ÉRIC VINÍCIUS | GLHAZYANNO BRAGA
+@Contributers: IDELFRIDES JORGE | JAIRO CHAVES | ÉRIC VINÍCIUS | GLHAZYANNO BRAGA
 
 Mail me by idelfridesjorge@alu.ufc.br
