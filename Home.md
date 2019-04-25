@@ -3,7 +3,6 @@
 
 O projeto consiste em uma   **Aplicação Web**   de  coleta de vagas de emprego e encaminhamento de candidatos. 
 
-------------
 
 ### Project:
 
