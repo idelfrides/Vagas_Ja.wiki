@@ -1,7 +1,7 @@
 # Welcome to the Vagas_Ja wiki!
 
 
-O projeto consiste em uma   **Aplicação Web**   coleta de vagas de emprego e encaminhamento de candidatos. 
+O projeto consiste em uma   **Aplicação Web**   de  coleta de vagas de emprego e encaminhamento de candidatos. 
 
 ------------
 
@@ -17,7 +17,7 @@ Bootstrap v4.0.0-beta.2 --> [Visit the site](https://getbootstrap.com)
 Framework: CodeIgniter 3.1.8  --> 
 [Know more](https://github.com/idelfrides/Codeigniter-Bootstrap)
 
-
+-------------
 
 STARTED PROJECT: 17th May, 2018.
 
