@@ -17,7 +17,7 @@ Framework: CodeIgniter 3.1.8  -->
 [Know more](https://github.com/idelfrides/Codeigniter-Bootstrap)
 
 
-### Building project
+### Building project:
 
 STARTED PROJECT: 17th May, 2018.
 
